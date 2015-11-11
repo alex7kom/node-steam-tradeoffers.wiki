@@ -24,4 +24,4 @@ A. It means that `node-steam` at least once failed to get cookies from Steam. Mo
 
 ## Q. I get some strange errors, 401, 403, etc.
 
-A. In some cases 401 error means your cookies are no longer valid, you need to get new cookies from Steam. In `node-steam` try to do `.webLogOn` again and re-setup trade offers. If you get 403 in Steam WebAPI methods, try to [regenerate your Web API key](https://steamcommunity.com/dev/apikey).
+A. In some cases 401 error means your cookies are no longer valid, you need to get new cookies from Steam. In `node-steam` try to do `.webLogOn` again and re-setup trade offers. If you get 403 in Steam WebAPI methods, try to [regenerate your Web API key](https://steamcommunity.com/dev/apikey). 403 occurs if familly mode is enabled.
